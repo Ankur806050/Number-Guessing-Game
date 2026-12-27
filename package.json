@@ -1,0 +1,20 @@
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "This is a simple number guessing game where the computer randomly selects a number and the user has to guess it. The user will be given a limited number of chances to guess the number. If the user guesses the number correctly, the game will end, and the user will win. Otherwise, the game will continue until the user runs out of chances.",
+  "homepage": "https://github.com/Ankur806050/Number-Guessing-Game#readme",
+  "bugs": {
+    "url": "https://github.com/Ankur806050/Number-Guessing-Game/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ankur806050/Number-Guessing-Game.git"
+  },
+  "license": "ISC",
+  "author": "Ankur Gupta",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
